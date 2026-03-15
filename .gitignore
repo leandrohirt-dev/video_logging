@@ -1,0 +1,24 @@
+# Arquivos de Log locais criados pelo script
+*.log
+
+# Pastas e arquivos gerados pelo Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Ambientes Virtuais (Virtual environments)
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Editor e IDE (VSCode, PyCharm, etc)
+.vscode/
+.idea/
+
+# Sistema Operacional (macOS)
+.DS_Store
